@@ -1,9 +1,253 @@
-/*assign LED_GREEN_O[8] = resetn;
-assign LED_GREEN_O[7] = VGA_enable;
-assign LED_GREEN_O[6] = (top_state == S_UART_RX);
-assign LED_GREEN_O[5] = (top_state == S_M2);
-assign LED_GREEN_O[4] = (top_state == S_M1);
-assign LED_GREEN_O[3] = M2_done;
-assign LED_GREEN_O[2] = M1_done;
-assign LED_GREEN_O[1] = ~SRAM_we_n;
-assign LED_GREEN_O[0] = Frame_error;*/
+/*couldn't open "transcript": permission denied
+cd /home/alir49/Desktop/project-group-77/sim
+# reading /usr/local/bin/Quartus/modelsim_ase/linuxaloem/../modelsim.ini
+do run.do
+# ../rtl
+# ../tb
+# .
+# TB
+# 
+# if {[file exists my_work]} {
+# 	vdel -lib my_work -all
+# }
+# 
+# vlib my_work
+# vmap work my_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work my_work 
+# Copying /usr/local/bin/Quartus/modelsim_ase/linuxaloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" "+define+SIMULATION" ../rtl/SRAM_controller.sv 
+# -- Compiling module SRAM_controller
+# 
+# Top level modules:
+# 	SRAM_controller
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/PB_controller.sv 
+# -- Compiling module PB_controller
+# 
+# Top level modules:
+# 	PB_controller
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/VGA_controller.sv 
+# -- Compiling module VGA_controller
+# 
+# Top level modules:
+# 	VGA_controller
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/convert_hex_to_seven_segment.sv 
+# -- Compiling module convert_hex_to_seven_segment
+# 
+# Top level modules:
+# 	convert_hex_to_seven_segment
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" "+define+SIMULATION" ../rtl/UART_receive_controller.sv 
+# -- Compiling package UART_receive_controller_sv_unit
+# -- Compiling module UART_receive_controller
+# 
+# Top level modules:
+# 	UART_receive_controller
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/UART_SRAM_interface.sv 
+# -- Compiling package UART_SRAM_interface_sv_unit
+# -- Compiling module UART_SRAM_interface
+# 
+# Top level modules:
+# 	UART_SRAM_interface
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/VGA_SRAM_interface.sv 
+# -- Compiling package VGA_SRAM_interface_sv_unit
+# -- Compiling module VGA_SRAM_interface
+# 
+# Top level modules:
+# 	VGA_SRAM_interface
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/Milestone2.sv 
+# -- Compiling module milestone2
+# 
+# Top level modules:
+# 	milestone2
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/Milestone1.sv 
+# -- Compiling module milestone1
+# 
+# Top level modules:
+# 	milestone1
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/project.sv 
+# -- Compiling package project_sv_unit
+# -- Compiling module project
+# 
+# Top level modules:
+# 	project
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/dual_port_RAM.v 
+# -- Compiling module dual_port_RAM
+# 
+# Top level modules:
+# 	dual_port_RAM
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/M2_fetch.sv 
+# -- Compiling module M2_fetch
+# 
+# Top level modules:
+# 	M2_fetch
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/M2_calc_T.sv 
+# -- Compiling module M2_calc_t
+# 
+# Top level modules:
+# 	M2_calc_t
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/M2_calc_s.sv 
+# -- Compiling module M2_calc_s
+# 
+# Top level modules:
+# 	M2_calc_s
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../rtl/M2_write_s.sv 
+# -- Compiling module M2_write_s
+# 
+# Top level modules:
+# 	M2_write_s
+# End time: 15:20:54 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:54 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../tb/tb_SRAM_Emulator.sv 
+# -- Compiling module tb_SRAM_Emulator
+# 
+# Top level modules:
+# 	tb_SRAM_Emulator
+# End time: 15:20:55 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 15:20:55 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work my_work "+define+DISABLE_DEFAULT_NET" ../tb/tb_project_v1.sv 
+# -- Compiling package tb_project_v1_sv_unit
+# -- Compiling module TB
+# 
+# Top level modules:
+# 	TB
+# End time: 15:20:55 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -t 100ps -L altera_mf_ver -lib my_work TB -voptargs="+acc" "+nowarn3116" 
+# Start time: 15:20:55 on Nov 30,2026
+# Loading sv_std.std
+# Loading my_work.tb_project_v1_sv_unit
+# Loading my_work.TB
+# Loading my_work.project_sv_unit
+# Loading my_work.project
+# Loading my_work.PB_controller
+# Loading my_work.VGA_SRAM_interface_sv_unit
+# Loading my_work.VGA_SRAM_interface
+# Loading my_work.VGA_controller
+# Loading my_work.UART_SRAM_interface_sv_unit
+# Loading my_work.UART_SRAM_interface
+# Loading my_work.UART_receive_controller_sv_unit
+# Loading my_work.UART_receive_controller
+# Loading my_work.milestone1
+# Loading my_work.milestone2
+# Loading my_work.dual_port_RAM
+# Loading altera_mf_ver.altsyncram
+# Loading my_work.M2_fetch
+# Loading my_work.M2_calc_t
+# Loading my_work.M2_calc_s
+# Loading my_work.M2_write_s
+# Loading my_work.SRAM_controller
+# Loading my_work.convert_hex_to_seven_segment
+# Loading my_work.tb_SRAM_Emulator
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# .main_pane.wave.interior.cs.body.pw.wf
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: TB.UUT.M2_unit.SPRIME_RAM.altsyncram_component.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: TB.UUT.M2_unit.C16_RAM.altsyncram_component.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: TB.UUT.M2_unit.T_RAM.altsyncram_component.m_default.altsyncram_inst
+# Warning: read_during_write_mode_mixed_ports is assumed as               OLD_DATA
+# Time: 0  Instance: TB.UUT.M2_unit.C8_RAM.altsyncram_component.m_default.altsyncram_inst
+# 
+# *** Asserting the asynchronous reset ***
+# *** Deasserting the asynchronous reset ***
+# 
+# Opening file "../data/example_2026_0.sram_d1" for initializing SRAM
+# 
+# Finish initializing SRAM
+# 
+#     0.32us: SRAM is now filled (UART transmission is finished)
+# 
+# 15251.43us: Re-entered the IDLE state (VGA mode)
+# 
+# Writing SRAM contents to file "../data/example_2026_0_tb.ppm"
+# 
+# 16832.13us: Detected posedge on Vertical Sync - start self-checking on the VGA output
+# 
+# Opening validation file "../data/example_2026_0_sw.ppm"
+# 
+# 22798.25us: Entering 224x168 display area ...
+# 
+# Red   mismatch at pixel ( 208,  156): expect=55, got=00
+# Green mismatch at pixel ( 208,  156): expect=42, got=00
+# Red   mismatch at pixel ( 209,  156): expect=5b, got=00
+# Green mismatch at pixel ( 209,  156): expect=47, got=00
+# Blue  mismatch at pixel ( 209,  156): expect=01, got=00
+# Red   mismatch at pixel ( 210,  156): expect=61, got=00
+# Green mismatch at pixel ( 210,  156): expect=4a, got=00
+# Blue  mismatch at pixel ( 210,  156): expect=05, got=00
+# Red   mismatch at pixel ( 211,  156): expect=5e, got=00
+# Green mismatch at pixel ( 211,  156): expect=47, got=00
+# Blue  mismatch at pixel ( 211,  156): expect=02, got=00
+# Stopped due to          11 mismatches!!!
+# ** Note: $stop    : ../tb/tb_project_v1.sv(321)
+#    Time: 22798370 ns  Iteration: 1  Instance: /TB
+# Break in Module TB at ../tb/tb_project_v1.sv line 321
+
+
+*/
