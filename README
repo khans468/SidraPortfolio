@@ -1,0 +1,9 @@
+/*assign LED_GREEN_O[8] = resetn;
+assign LED_GREEN_O[7] = VGA_enable;
+assign LED_GREEN_O[6] = (top_state == S_UART_RX);
+assign LED_GREEN_O[5] = (top_state == S_M2);
+assign LED_GREEN_O[4] = (top_state == S_M1);
+assign LED_GREEN_O[3] = M2_done;
+assign LED_GREEN_O[2] = M1_done;
+assign LED_GREEN_O[1] = ~SRAM_we_n;
+assign LED_GREEN_O[0] = Frame_error;*/
